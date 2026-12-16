@@ -1,0 +1,9 @@
+training_rows,partition,balanced_accuracy,recall
+99,train,1.0,1.0
+99,curve_validation,0.5538461538461539,0.4
+199,train,1.0,1.0
+199,curve_validation,0.610989010989011,0.5142857142857142
+299,train,1.0,1.0
+299,curve_validation,0.5956043956043956,0.5142857142857142
+399,train,1.0,1.0
+399,curve_validation,0.6384615384615384,0.6

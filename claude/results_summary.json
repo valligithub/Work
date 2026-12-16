@@ -1,0 +1,784 @@
+{
+  "77/23": {
+    "rows": {
+      "fit": 472,
+      "curve": 119,
+      "test": 177
+    },
+    "plain_pos_weight": 2.0,
+    "pos_weight_choices": [
+      1.5,
+      2.0,
+      3.0
+    ],
+    "models": {
+      "RF default": {
+        "test": {
+          "balanced_accuracy": 0.7325385694249649,
+          "recall": 0.6129032258064516,
+          "specificity": 0.8521739130434782,
+          "precision": 0.6909090909090909,
+          "f1": 0.6495726495726496,
+          "mcc": 0.47941155442231115,
+          "roc_auc": 0.8309256661991585,
+          "pr_auc": 0.7185067102607929,
+          "log_loss": 0.47193837633189145,
+          "accuracy": 0.768361581920904,
+          "tn": 98,
+          "fp": 17,
+          "fn": 24,
+          "tp": 38
+        },
+        "feature_importance": {
+          "pregnancies": 0.0724518130327752,
+          "glucose": 0.20410821360142853,
+          "blood_pressure": 0.08391646372054687,
+          "skin_thickness": 0.10384065091733168,
+          "insulin": 0.12345722621028143,
+          "bmi": 0.12749640062289555,
+          "diabetes_pedigree": 0.12084600231653787,
+          "age": 0.11250443671289369,
+          "pregnancies_missing": 0.006308541473704987,
+          "glucose_missing": 0.007177232164656862,
+          "blood_pressure_missing": 0.00802104176649639,
+          "skin_thickness_missing": 0.012522969103533415,
+          "insulin_missing": 0.012650815242087549,
+          "bmi_missing": 0.0035647259127654235,
+          "age_missing": 0.001133467202064397
+        },
+        "error_groups": {
+          "TN": {
+            "n": 98,
+            "median": {
+              "pregnancies": 2.0,
+              "glucose": 101.5,
+              "blood_pressure": 68.0,
+              "skin_thickness": 25.0,
+              "insulin": 97.0,
+              "bmi": 29.75,
+              "diabetes_pedigree": 0.363,
+              "age": 25.0
+            }
+          },
+          "FP": {
+            "n": 17,
+            "median": {
+              "pregnancies": 4.0,
+              "glucose": 145.0,
+              "blood_pressure": 78.0,
+              "skin_thickness": 31.0,
+              "insulin": 227.5,
+              "bmi": 30.0,
+              "diabetes_pedigree": 0.439,
+              "age": 37.0
+            }
+          },
+          "FN": {
+            "n": 24,
+            "median": {
+              "pregnancies": 3.0,
+              "glucose": 112.0,
+              "blood_pressure": 70.0,
+              "skin_thickness": 30.0,
+              "insulin": 166.0,
+              "bmi": 33.650000000000006,
+              "diabetes_pedigree": 0.28700000000000003,
+              "age": 29.5
+            }
+          },
+          "TP": {
+            "n": 38,
+            "median": {
+              "pregnancies": 6.0,
+              "glucose": 156.0,
+              "blood_pressure": 74.0,
+              "skin_thickness": 32.0,
+              "insulin": 192.5,
+              "bmi": 34.6,
+              "diabetes_pedigree": 0.5660000000000001,
+              "age": 41.0
+            }
+          }
+        }
+      },
+      "RF tuned": {
+        "test": {
+          "balanced_accuracy": 0.7454417952314165,
+          "recall": 0.8387096774193549,
+          "specificity": 0.6521739130434783,
+          "precision": 0.5652173913043478,
+          "f1": 0.6753246753246753,
+          "mcc": 0.46872692667781324,
+          "roc_auc": 0.8551192145862552,
+          "pr_auc": 0.7520579876831898,
+          "log_loss": 0.5153976007375872,
+          "accuracy": 0.7175141242937854,
+          "tn": 75,
+          "fp": 40,
+          "fn": 10,
+          "tp": 52
+        },
+        "feature_importance": {
+          "pregnancies": 0.03629201581783609,
+          "glucose": 0.3330161177027148,
+          "blood_pressure": 0.03078976847082244,
+          "skin_thickness": 0.07162095549145468,
+          "insulin": 0.15241967750307348,
+          "bmi": 0.17253622787173944,
+          "diabetes_pedigree": 0.0804431071615848,
+          "age": 0.11447212038607948,
+          "pregnancies_missing": 0.00022926113766591784,
+          "glucose_missing": 0.00135786121821933,
+          "blood_pressure_missing": 0.0009982827108249487,
+          "skin_thickness_missing": 0.0031952835967254452,
+          "insulin_missing": 0.0024069115576509518,
+          "bmi_missing": 0.00022240937360824538,
+          "age_missing": 0.0
+        },
+        "error_groups": {
+          "TN": {
+            "n": 75,
+            "median": {
+              "pregnancies": 2.0,
+              "glucose": 97.0,
+              "blood_pressure": 66.0,
+              "skin_thickness": 23.0,
+              "insulin": 86.0,
+              "bmi": 28.3,
+              "diabetes_pedigree": 0.334,
+              "age": 24.0
+            }
+          },
+          "FP": {
+            "n": 40,
+            "median": {
+              "pregnancies": 4.0,
+              "glucose": 123.5,
+              "blood_pressure": 74.0,
+              "skin_thickness": 32.0,
+              "insulin": 165.5,
+              "bmi": 32.45,
+              "diabetes_pedigree": 0.429,
+              "age": 37.0
+            }
+          },
+          "FN": {
+            "n": 10,
+            "median": {
+              "pregnancies": 2.5,
+              "glucose": 106.0,
+              "blood_pressure": 64.0,
+              "skin_thickness": 30.5,
+              "insulin": 72.0,
+              "bmi": 34.2,
+              "diabetes_pedigree": 0.28700000000000003,
+              "age": 27.0
+            }
+          },
+          "TP": {
+            "n": 52,
+            "median": {
+              "pregnancies": 5.0,
+              "glucose": 151.0,
+              "blood_pressure": 74.0,
+              "skin_thickness": 31.0,
+              "insulin": 188.0,
+              "bmi": 34.3,
+              "diabetes_pedigree": 0.524,
+              "age": 40.5
+            }
+          }
+        },
+        "best_params": {
+          "class_weight": {
+            "0": 1,
+            "1": 3.0
+          },
+          "max_depth": 4,
+          "max_features": 0.5,
+          "min_samples_leaf": 3,
+          "n_estimators": 300
+        },
+        "cv_balanced_accuracy": 0.7470386039132733,
+        "cv_recall": 0.8
+      },
+      "XGB default": {
+        "test": {
+          "balanced_accuracy": 0.705820476858345,
+          "recall": 0.6290322580645161,
+          "specificity": 0.782608695652174,
+          "precision": 0.609375,
+          "f1": 0.6190476190476191,
+          "mcc": 0.40872775695861285,
+          "roc_auc": 0.8168302945301542,
+          "pr_auc": 0.6748360203844912,
+          "log_loss": 0.7428406301305387,
+          "accuracy": 0.7288135593220338,
+          "tn": 90,
+          "fp": 25,
+          "fn": 23,
+          "tp": 39
+        },
+        "feature_importance": {
+          "pregnancies": 0.0841707041365328,
+          "glucose": 0.21795329260547713,
+          "blood_pressure": 0.06303051489773481,
+          "skin_thickness": 0.08789036201777231,
+          "insulin": 0.07271388606511868,
+          "bmi": 0.07913510228008641,
+          "diabetes_pedigree": 0.08046097787982094,
+          "age": 0.08427987750052676,
+          "pregnancies_missing": 0.0,
+          "glucose_missing": 0.09376883320622642,
+          "blood_pressure_missing": 0.0,
+          "skin_thickness_missing": 0.05611164457271365,
+          "insulin_missing": 0.04732586352979323,
+          "bmi_missing": 0.033158971110521025,
+          "age_missing": 0.0
+        },
+        "error_groups": {
+          "TN": {
+            "n": 90,
+            "median": {
+              "pregnancies": 2.0,
+              "glucose": 100.0,
+              "blood_pressure": 68.0,
+              "skin_thickness": 25.0,
+              "insulin": 90.0,
+              "bmi": 28.8,
+              "diabetes_pedigree": 0.349,
+              "age": 25.0
+            }
+          },
+          "FP": {
+            "n": 25,
+            "median": {
+              "pregnancies": 4.0,
+              "glucose": 126.0,
+              "blood_pressure": 74.5,
+              "skin_thickness": 31.5,
+              "insulin": 176.0,
+              "bmi": 31.65,
+              "diabetes_pedigree": 0.439,
+              "age": 37.0
+            }
+          },
+          "FN": {
+            "n": 23,
+            "median": {
+              "pregnancies": 4.0,
+              "glucose": 114.5,
+              "blood_pressure": 70.0,
+              "skin_thickness": 30.0,
+              "insulin": 125.0,
+              "bmi": 33.7,
+              "diabetes_pedigree": 0.343,
+              "age": 31.0
+            }
+          },
+          "TP": {
+            "n": 39,
+            "median": {
+              "pregnancies": 4.5,
+              "glucose": 154.0,
+              "blood_pressure": 73.0,
+              "skin_thickness": 32.0,
+              "insulin": 185.0,
+              "bmi": 34.349999999999994,
+              "diabetes_pedigree": 0.554,
+              "age": 40.0
+            }
+          }
+        }
+      },
+      "XGB tuned": {
+        "test": {
+          "balanced_accuracy": 0.7547685834502105,
+          "recall": 0.8225806451612904,
+          "specificity": 0.6869565217391305,
+          "precision": 0.5862068965517241,
+          "f1": 0.6845637583892618,
+          "mcc": 0.48622776190080796,
+          "roc_auc": 0.840953716690042,
+          "pr_auc": 0.7213986284811534,
+          "log_loss": 0.5415966786679786,
+          "accuracy": 0.7344632768361582,
+          "tn": 79,
+          "fp": 36,
+          "fn": 11,
+          "tp": 51
+        },
+        "feature_importance": {
+          "pregnancies": 0.12228261679410934,
+          "glucose": 0.250143826007843,
+          "blood_pressure": 0.05313124135136604,
+          "skin_thickness": 0.06774971634149551,
+          "insulin": 0.10844201594591141,
+          "bmi": 0.163880854845047,
+          "diabetes_pedigree": 0.1181647926568985,
+          "age": 0.11620496213436127,
+          "pregnancies_missing": 0.0,
+          "glucose_missing": 0.0,
+          "blood_pressure_missing": 0.0,
+          "skin_thickness_missing": 0.0,
+          "insulin_missing": 0.0,
+          "bmi_missing": 0.0,
+          "age_missing": 0.0
+        },
+        "error_groups": {
+          "TN": {
+            "n": 79,
+            "median": {
+              "pregnancies": 2.0,
+              "glucose": 98.5,
+              "blood_pressure": 66.0,
+              "skin_thickness": 23.0,
+              "insulin": 87.0,
+              "bmi": 28.5,
+              "diabetes_pedigree": 0.318,
+              "age": 24.0
+            }
+          },
+          "FP": {
+            "n": 36,
+            "median": {
+              "pregnancies": 4.0,
+              "glucose": 123.5,
+              "blood_pressure": 74.0,
+              "skin_thickness": 32.0,
+              "insulin": 165.0,
+              "bmi": 31.65,
+              "diabetes_pedigree": 0.4515,
+              "age": 37.0
+            }
+          },
+          "FN": {
+            "n": 11,
+            "median": {
+              "pregnancies": 3.0,
+              "glucose": 101.5,
+              "blood_pressure": 66.0,
+              "skin_thickness": 30.0,
+              "insulin": 72.0,
+              "bmi": 34.6,
+              "diabetes_pedigree": 0.296,
+              "age": 27.0
+            }
+          },
+          "TP": {
+            "n": 51,
+            "median": {
+              "pregnancies": 5.0,
+              "glucose": 152.0,
+              "blood_pressure": 74.0,
+              "skin_thickness": 32.0,
+              "insulin": 188.0,
+              "bmi": 34.3,
+              "diabetes_pedigree": 0.528,
+              "age": 40.0
+            }
+          }
+        },
+        "best_params": {
+          "learning_rate": 0.03,
+          "max_depth": 3,
+          "n_estimators": 100,
+          "scale_pos_weight": 3.0
+        },
+        "cv_balanced_accuracy": 0.7343741486787494,
+        "cv_recall": 0.8303030303030303
+      }
+    }
+  },
+  "65/35": {
+    "rows": {
+      "fit": 399,
+      "curve": 100,
+      "test": 269
+    },
+    "plain_pos_weight": 2.0,
+    "pos_weight_choices": [
+      1.5,
+      2.0,
+      3.0
+    ],
+    "models": {
+      "RF default": {
+        "test": {
+          "balanced_accuracy": 0.7358966565349544,
+          "recall": 0.648936170212766,
+          "specificity": 0.8228571428571428,
+          "precision": 0.6630434782608695,
+          "f1": 0.6559139784946236,
+          "mcc": 0.47419195919950463,
+          "roc_auc": 0.8390273556231003,
+          "pr_auc": 0.7107450017859253,
+          "log_loss": 0.46620881395898267,
+          "accuracy": 0.7620817843866171,
+          "tn": 144,
+          "fp": 31,
+          "fn": 33,
+          "tp": 61
+        },
+        "feature_importance": {
+          "pregnancies": 0.06910747943971271,
+          "glucose": 0.2544786125915413,
+          "blood_pressure": 0.07443440659156858,
+          "skin_thickness": 0.10097944410221095,
+          "insulin": 0.12857624982469373,
+          "bmi": 0.11836809334503899,
+          "diabetes_pedigree": 0.10870218352598486,
+          "age": 0.09826276708633602,
+          "pregnancies_missing": 0.0030147270819743297,
+          "glucose_missing": 0.0064901487952039915,
+          "blood_pressure_missing": 0.008410746163411831,
+          "skin_thickness_missing": 0.012421753639239018,
+          "insulin_missing": 0.011775489500175573,
+          "bmi_missing": 0.004443607424519696,
+          "age_missing": 0.0005342908883883275
+        },
+        "error_groups": {
+          "TN": {
+            "n": 144,
+            "median": {
+              "pregnancies": 2.0,
+              "glucose": 102.0,
+              "blood_pressure": 68.0,
+              "skin_thickness": 23.0,
+              "insulin": 86.0,
+              "bmi": 29.5,
+              "diabetes_pedigree": 0.316,
+              "age": 25.0
+            }
+          },
+          "FP": {
+            "n": 31,
+            "median": {
+              "pregnancies": 4.0,
+              "glucose": 141.0,
+              "blood_pressure": 74.5,
+              "skin_thickness": 32.0,
+              "insulin": 198.5,
+              "bmi": 30.0,
+              "diabetes_pedigree": 0.464,
+              "age": 36.0
+            }
+          },
+          "FN": {
+            "n": 33,
+            "median": {
+              "pregnancies": 3.0,
+              "glucose": 112.5,
+              "blood_pressure": 72.0,
+              "skin_thickness": 30.0,
+              "insulin": 148.5,
+              "bmi": 33.3,
+              "diabetes_pedigree": 0.296,
+              "age": 32.0
+            }
+          },
+          "TP": {
+            "n": 61,
+            "median": {
+              "pregnancies": 5.5,
+              "glucose": 155.0,
+              "blood_pressure": 73.0,
+              "skin_thickness": 32.0,
+              "insulin": 205.0,
+              "bmi": 34.95,
+              "diabetes_pedigree": 0.554,
+              "age": 38.0
+            }
+          }
+        }
+      },
+      "RF tuned": {
+        "test": {
+          "balanced_accuracy": 0.7544984802431611,
+          "recall": 0.8404255319148937,
+          "specificity": 0.6685714285714286,
+          "precision": 0.5766423357664233,
+          "f1": 0.683982683982684,
+          "mcc": 0.48545713765606047,
+          "roc_auc": 0.8456534954407294,
+          "pr_auc": 0.7598803811518959,
+          "log_loss": 0.5208343584331128,
+          "accuracy": 0.7286245353159851,
+          "tn": 117,
+          "fp": 58,
+          "fn": 15,
+          "tp": 79
+        },
+        "feature_importance": {
+          "pregnancies": 0.04336639115414745,
+          "glucose": 0.44284977251086405,
+          "blood_pressure": 0.02395616438360505,
+          "skin_thickness": 0.08441554525563236,
+          "insulin": 0.16180054157189605,
+          "bmi": 0.08909585561278976,
+          "diabetes_pedigree": 0.07866507139825998,
+          "age": 0.06732923189149598,
+          "pregnancies_missing": 0.0,
+          "glucose_missing": 0.0005788474976395854,
+          "blood_pressure_missing": 0.0019432105770653062,
+          "skin_thickness_missing": 0.0031710845447850515,
+          "insulin_missing": 0.002673610509777726,
+          "bmi_missing": 0.0001546730920416331,
+          "age_missing": 0.0
+        },
+        "error_groups": {
+          "TN": {
+            "n": 117,
+            "median": {
+              "pregnancies": 2.0,
+              "glucose": 99.0,
+              "blood_pressure": 66.0,
+              "skin_thickness": 23.0,
+              "insulin": 73.5,
+              "bmi": 28.4,
+              "diabetes_pedigree": 0.334,
+              "age": 24.0
+            }
+          },
+          "FP": {
+            "n": 58,
+            "median": {
+              "pregnancies": 4.0,
+              "glucose": 128.0,
+              "blood_pressure": 74.0,
+              "skin_thickness": 32.0,
+              "insulin": 173.0,
+              "bmi": 31.3,
+              "diabetes_pedigree": 0.392,
+              "age": 33.0
+            }
+          },
+          "FN": {
+            "n": 15,
+            "median": {
+              "pregnancies": 3.0,
+              "glucose": 102.0,
+              "blood_pressure": 71.0,
+              "skin_thickness": 30.5,
+              "insulin": 88.0,
+              "bmi": 33.650000000000006,
+              "diabetes_pedigree": 0.296,
+              "age": 29.0
+            }
+          },
+          "TP": {
+            "n": 79,
+            "median": {
+              "pregnancies": 5.0,
+              "glucose": 150.5,
+              "blood_pressure": 73.0,
+              "skin_thickness": 31.5,
+              "insulin": 185.0,
+              "bmi": 34.5,
+              "diabetes_pedigree": 0.52,
+              "age": 38.0
+            }
+          }
+        },
+        "best_params": {
+          "class_weight": {
+            "0": 1,
+            "1": 3.0
+          },
+          "max_depth": 4,
+          "max_features": 0.5,
+          "min_samples_leaf": 5,
+          "n_estimators": 300
+        },
+        "cv_balanced_accuracy": 0.7562067562067563,
+        "cv_recall": 0.8201058201058201
+      },
+      "XGB default": {
+        "test": {
+          "balanced_accuracy": 0.723677811550152,
+          "recall": 0.6702127659574468,
+          "specificity": 0.7771428571428571,
+          "precision": 0.6176470588235294,
+          "f1": 0.6428571428571429,
+          "mcc": 0.4396200894897318,
+          "roc_auc": 0.807355623100304,
+          "pr_auc": 0.6601888739574263,
+          "log_loss": 0.7608740881044795,
+          "accuracy": 0.7397769516728625,
+          "tn": 136,
+          "fp": 39,
+          "fn": 31,
+          "tp": 63
+        },
+        "feature_importance": {
+          "pregnancies": 0.07612823532483157,
+          "glucose": 0.22467305068098894,
+          "blood_pressure": 0.05726530837830205,
+          "skin_thickness": 0.06973092171777227,
+          "insulin": 0.07492815554998451,
+          "bmi": 0.07111631231113526,
+          "diabetes_pedigree": 0.06380225702497279,
+          "age": 0.062365047649735494,
+          "pregnancies_missing": 0.0,
+          "glucose_missing": 0.0,
+          "blood_pressure_missing": 0.08275720235619517,
+          "skin_thickness_missing": 0.07648870182172038,
+          "insulin_missing": 0.14074468424979636,
+          "bmi_missing": 0.0,
+          "age_missing": 0.0
+        },
+        "error_groups": {
+          "TN": {
+            "n": 136,
+            "median": {
+              "pregnancies": 2.0,
+              "glucose": 102.0,
+              "blood_pressure": 68.0,
+              "skin_thickness": 23.0,
+              "insulin": 87.0,
+              "bmi": 28.9,
+              "diabetes_pedigree": 0.3125,
+              "age": 25.0
+            }
+          },
+          "FP": {
+            "n": 39,
+            "median": {
+              "pregnancies": 4.0,
+              "glucose": 134.0,
+              "blood_pressure": 74.0,
+              "skin_thickness": 32.0,
+              "insulin": 193.0,
+              "bmi": 31.2,
+              "diabetes_pedigree": 0.439,
+              "age": 36.0
+            }
+          },
+          "FN": {
+            "n": 31,
+            "median": {
+              "pregnancies": 4.0,
+              "glucose": 108.0,
+              "blood_pressure": 74.0,
+              "skin_thickness": 30.0,
+              "insulin": 156.0,
+              "bmi": 33.650000000000006,
+              "diabetes_pedigree": 0.326,
+              "age": 33.0
+            }
+          },
+          "TP": {
+            "n": 63,
+            "median": {
+              "pregnancies": 5.0,
+              "glucose": 155.0,
+              "blood_pressure": 72.0,
+              "skin_thickness": 32.0,
+              "insulin": 185.0,
+              "bmi": 34.9,
+              "diabetes_pedigree": 0.52,
+              "age": 38.0
+            }
+          }
+        }
+      },
+      "XGB tuned": {
+        "test": {
+          "balanced_accuracy": 0.7683890577507599,
+          "recall": 0.851063829787234,
+          "specificity": 0.6857142857142857,
+          "precision": 0.5925925925925926,
+          "f1": 0.6986899563318777,
+          "mcc": 0.5118685763578373,
+          "roc_auc": 0.8417629179331307,
+          "pr_auc": 0.7277532177027526,
+          "log_loss": 0.5463635059855678,
+          "accuracy": 0.7434944237918215,
+          "tn": 120,
+          "fp": 55,
+          "fn": 14,
+          "tp": 80
+        },
+        "feature_importance": {
+          "pregnancies": 0.11029577912663097,
+          "glucose": 0.31190480660824815,
+          "blood_pressure": 0.05671884085052257,
+          "skin_thickness": 0.12939023252667384,
+          "insulin": 0.10388435297515113,
+          "bmi": 0.12771908210033667,
+          "diabetes_pedigree": 0.08594624465383557,
+          "age": 0.07414067233447268,
+          "pregnancies_missing": 0.0,
+          "glucose_missing": 0.0,
+          "blood_pressure_missing": 0.0,
+          "skin_thickness_missing": 0.0,
+          "insulin_missing": 0.0,
+          "bmi_missing": 0.0,
+          "age_missing": 0.0
+        },
+        "error_groups": {
+          "TN": {
+            "n": 120,
+            "median": {
+              "pregnancies": 2.0,
+              "glucose": 100.0,
+              "blood_pressure": 68.0,
+              "skin_thickness": 22.0,
+              "insulin": 82.0,
+              "bmi": 28.35,
+              "diabetes_pedigree": 0.321,
+              "age": 25.0
+            }
+          },
+          "FP": {
+            "n": 55,
+            "median": {
+              "pregnancies": 4.0,
+              "glucose": 127.0,
+              "blood_pressure": 74.0,
+              "skin_thickness": 32.0,
+              "insulin": 170.0,
+              "bmi": 31.2,
+              "diabetes_pedigree": 0.411,
+              "age": 32.0
+            }
+          },
+          "FN": {
+            "n": 14,
+            "median": {
+              "pregnancies": 2.5,
+              "glucose": 102.0,
+              "blood_pressure": 74.0,
+              "skin_thickness": 31.0,
+              "insulin": 81.0,
+              "bmi": 33.7,
+              "diabetes_pedigree": 0.2945,
+              "age": 29.0
+            }
+          },
+          "TP": {
+            "n": 80,
+            "median": {
+              "pregnancies": 5.0,
+              "glucose": 150.5,
+              "blood_pressure": 72.0,
+              "skin_thickness": 31.0,
+              "insulin": 184.5,
+              "bmi": 34.45,
+              "diabetes_pedigree": 0.518,
+              "age": 38.0
+            }
+          }
+        },
+        "best_params": {
+          "learning_rate": 0.03,
+          "max_depth": 2,
+          "n_estimators": 300,
+          "scale_pos_weight": 3.0
+        },
+        "cv_balanced_accuracy": 0.7427553927553927,
+        "cv_recall": 0.8124338624338623
+      }
+    }
+  }
+}
